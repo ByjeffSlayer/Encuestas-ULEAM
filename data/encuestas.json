@@ -1,0 +1,131 @@
+
+[
+  {
+    "id": "ejemplo-001",
+    "titulo": "Evaluación del desempeño docente",
+    "asignatura": "Evaluación académica",
+    "creador": "docente",
+    "fecha": "2026-11-30",
+    "fechaLimite": "2027-12-31",
+    "anonima": true,
+    "estado": "Activa",
+    "preguntas": [
+      {
+        "enunciado": "¿Cómo califica la metodología de enseñanza del docente?",
+        "tipo": "Opcion multiple",
+        "opciones": ["Excelente", "Buena", "Regular", "Deficiente"]
+      },
+      {
+        "enunciado": "¿El docente explica claramente los contenidos de la asignatura?",
+        "tipo": "Opcion multiple",
+        "opciones": ["Siempre", "Casi siempre", "A veces", "Nunca"]
+      },
+      {
+        "enunciado": "Califique el dominio de los contenidos por parte del docente.",
+        "tipo": "Escala numérica",
+        "opciones": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "enunciado": "Califique su satisfacción general con las clases.",
+        "tipo": "Escala numérica",
+        "opciones": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "enunciado": "¿Qué aspectos considera que debería mejorar el docente?",
+        "tipo": "Respuesta corta",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "ejemplo-002",
+    "titulo": "Satisfacción con los servicios universitarios",
+    "asignatura": "Bienestar universitario",
+    "creador": "docente",
+    "fecha": "2026-11-30",
+    "fechaLimite": "2027-12-31",
+    "anonima": true,
+    "estado": "Activa",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué servicio universitario utiliza con mayor frecuencia?",
+        "tipo": "Opcion multiple",
+        "opciones": [
+          "Biblioteca",
+          "Laboratorios",
+          "Bienestar estudiantil",
+          "Servicios administrativos"
+        ]
+      },
+      {
+        "enunciado": "Califique la calidad de los servicios universitarios.",
+        "tipo": "Escala numérica",
+        "opciones": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "enunciado": "¿Considera que los servicios satisfacen sus necesidades?",
+        "tipo": "Opcion multiple",
+        "opciones": ["Sí", "Parcialmente", "No"]
+      },
+      {
+        "enunciado": "¿Qué servicio universitario considera que debería mejorar?",
+        "tipo": "Respuesta corta",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "ejemplo-003",
+    "titulo": "Uso de herramientas tecnológicas",
+    "asignatura": "Tecnología",
+    "creador": "docente",
+    "fecha": "2026-11-30",
+    "fechaLimite": "2027-12-31",
+    "anonima": false,
+    "estado": "Pendiente",
+    "preguntas": [
+      {
+        "enunciado": "¿Con qué frecuencia utiliza plataformas educativas digitales?",
+        "tipo": "Opcion multiple",
+        "opciones": ["Diariamente", "Semanalmente", "Ocasionalmente", "Nunca"]
+      },
+      {
+        "enunciado": "Califique la facilidad de uso de las plataformas institucionales.",
+        "tipo": "Escala numérica",
+        "opciones": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "enunciado": "¿Qué herramienta tecnológica le gustaría incorporar en sus clases?",
+        "tipo": "Respuesta corta",
+        "opciones": []
+      }
+    ]
+  },
+  {
+    "id": "ejemplo-004",
+    "titulo": "Evaluación de infraestructura universitaria",
+    "asignatura": "Infraestructura",
+    "creador": "docente",
+    "fecha": "2026-11-01",
+    "fechaLimite": "2026-11-25",
+    "anonima": true,
+    "estado": "Cerrada",
+    "preguntas": [
+      {
+        "enunciado": "¿En qué condiciones considera que se encuentran las aulas?",
+        "tipo": "Opcion multiple",
+        "opciones": ["Excelentes", "Buenas", "Regulares", "Deficientes"]
+      },
+      {
+        "enunciado": "Califique la infraestructura general de la universidad.",
+        "tipo": "Escala numérica",
+        "opciones": ["1", "2", "3", "4", "5"]
+      },
+      {
+        "enunciado": "¿Qué instalaciones considera que necesitan mejoras?",
+        "tipo": "Respuesta corta",
+        "opciones": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "user": "admin",
+    "pass": "admin123",
+    "rol": "Administrador",
+    "nombre": "Administrador del Sistema",
+    "email": "admin@uleam.edu.ec",
+    "activo": true
+  },
+  {
+    "user": "docente",
+    "pass": "docente123",
+    "rol": "Encuestador",
+    "nombre": "Prof. Carlos Mendoza",
+    "email": "carlos.mendoza@uleam.edu.ec",
+    "activo": true
+  },
+  {
+    "user": "estudiante",
+    "pass": "estudiante123",
+    "rol": "Estudiante",
+    "nombre": "Juan Pérez",
+    "email": "juan.perez@live.uleam.edu.ec",
+    "activo": true
+  }
+]
